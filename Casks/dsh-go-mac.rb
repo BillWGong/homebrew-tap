@@ -1,17 +1,17 @@
 cask "dsh-go-mac" do
-  version "1.0.23"
-  sha256 "d2caeabf8e5dcd72fd9e74f35e840326886dbc07a55516af735e035645be315a"
+  version "2.1.1"
+  sha256 "dfc42d65bfc77d1326ceeb28c198c4254c9d3b7dc4948cbd2f6ca97cee8b52a9"
 
   url "https://github.com/BillWGong/dsh-go-mac/releases/download/v#{version}/dsh-go-mac-#{version}-macos-arm64.dmg",
       verified: "github.com/BillWGong/dsh-go-mac/"
   name "DSH Go Mac"
-  desc "Native macOS client for DeepSeek Harness"
+  desc "Desktop agent client for macOS built on the DSH Go ecosystem"
   homepage "https://dsh.billw.top/"
 
   depends_on arch: :arm64
   depends_on macos: :monterey
 
-  app "dsh_go.app", target: "DSH Go Mac.app"
+  app "DSH Go Mac.app"
 
   caveats <<~EOS
     This build is unsigned. If macOS refuses to open it, run:
