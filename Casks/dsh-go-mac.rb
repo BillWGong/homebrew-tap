@@ -1,6 +1,6 @@
 cask "dsh-go-mac" do
-  version "2.1.1"
-  sha256 "dfc42d65bfc77d1326ceeb28c198c4254c9d3b7dc4948cbd2f6ca97cee8b52a9"
+  version "2.4.0"
+  sha256 "1ae261c01000b1e37e9da365092656ce329753100d434121874ef1cbb0a8fa19"
 
   url "https://github.com/BillWGong/dsh-go-mac/releases/download/v#{version}/dsh-go-mac-#{version}-macos-arm64.dmg",
       verified: "github.com/BillWGong/dsh-go-mac/"
